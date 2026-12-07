@@ -1,6 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:0F3D2E,100:0D1117&height=200&section=header&text=PRATHIVAN%20T&fontSize=56&fontColor=00FF9C&fontAlignY=42&desc=%3C%2F%3E%20Python%20%26%20Frappe%20Developer&descSize=20&descAlignY=64&animation=fadeIn" width="100%" />
+<pre align="center">
+██████╗ ██████╗  █████╗ ████████╗██╗  ██╗██╗██╗   ██╗ █████╗ ███╗   ██╗
+██╔══██╗██╔══██╗██╔══██╗╚══██╔══╝██║  ██║██║██║   ██║██╔══██╗████╗  ██║
+██████╔╝██████╔╝███████║   ██║   ███████║██║██║   ██║███████║██╔██╗ ██║
+██╔═══╝ ██╔══██╗██╔══██║   ██║   ██╔══██║██║╚██╗ ██╔╝██╔══██║██║╚██╗██║
+██║     ██║  ██║██║  ██║   ██║   ██║  ██║██║ ╚████╔╝ ██║  ██║██║ ╚████║
+╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝
+</pre>
+
+<h3 align="center"><code>&lt;/&gt; Python &amp; Frappe Developer</code></h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&multiline=false&width=640&lines=%24+whoami;%3E+Python+%26+Frappe+Developer;%24+cat+stack.txt;%3E+Python+%7C+Frappe+%7C+ERPNext+%7C+REST+APIs;%24+echo+%24MISSION;%3E+Turning+business+logic+into+ERP+systems+%E2%9A%A1" alt="Typing SVG" />
 
@@ -11,7 +20,7 @@
 <a href="mailto:prathivanthirunavukkarasu98@gmail.com"><img src="https://img.shields.io/badge/-Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C&labelColor=0D1117" /></a>
 <a href="https://medium.com/@prathivanthirunavukkarasu98"><img src="https://img.shields.io/badge/-Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00FF9C&labelColor=0D1117" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=00FF9C&style=flat-square&labelColor=0D1117" />
+<img src="https://komarev.com/ghpvc/?username=prathivan&label=PROFILE+VIEWS&color=00FF9C&style=flat-square&labelColor=0D1117" />
 
 </div>
 
@@ -146,10 +155,7 @@ certification: Full Stack Web Developer (Python, HTML, CSS, JS) — QSpiders, In
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&border_radius=10" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&border_radius=10" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&area_color=0F3D2E&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=prathivan&theme=dark&background=0D1117&border=30363D&ring=00FF9C&fire=00FF9C&currStreakNum=00FF9C&sideNums=E6EDF3&currStreakLabel=00FF9C&sideLabels=7D8590&dates=7D8590&hide_border=false" alt="GitHub streak" />
 
 </div>
 
@@ -169,6 +175,8 @@ $ ping prathivan
 
 `📍 Dammam, Saudi Arabia` · `+966 50 306 3591` · `+91 97512 07439`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3D2E,100:00FF9C&height=110&section=footer&text=%24%20exit%200&fontSize=20&fontColor=00FF9C&fontAlignY=70" width="100%" />
+```bash
+$ exit 0  # thanks for visiting 👋
+```
 
 </div>
