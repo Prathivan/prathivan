@@ -1,114 +1,174 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=28&duration=3000&pause=1000&color=6C5CE7&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Prathivan+T;Frappe+%26+ERPNext+Developer;Python+%7C+JavaScript+%7C+REST+APIs;Building+scalable+ERP+solutions" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:0F3D2E,100:0D1117&height=200&section=header&text=PRATHIVAN%20T&fontSize=56&fontColor=00FF9C&fontAlignY=42&desc=%3C%2F%3E%20Python%20%26%20Frappe%20Developer&descSize=20&descAlignY=64&animation=fadeIn" width="100%" />
 
-### Software Developer & Mechanical Engineer · Turning business problems into scalable ERP systems
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&multiline=false&width=640&lines=%24+whoami;%3E+Python+%26+Frappe+Developer;%24+cat+stack.txt;%3E+Python+%7C+Frappe+%7C+ERPNext+%7C+REST+APIs;%24+echo+%24MISSION;%3E+Turning+business+logic+into+ERP+systems+%E2%9A%A1" alt="Typing SVG" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.prathivan.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathivan-thirunavukkarasu)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathivanthirunavukkarasu98@gmail.com)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@prathivanthirunavukkarasu98)
+<br/>
+
+<a href="https://www.prathivan.com"><img src="https://img.shields.io/badge/-prathivan.com-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF9C&labelColor=0D1117" /></a>
+<a href="https://www.linkedin.com/in/prathivan-thirunavukkarasu"><img src="https://img.shields.io/badge/-LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF9C&labelColor=0D1117" /></a>
+<a href="mailto:prathivanthirunavukkarasu98@gmail.com"><img src="https://img.shields.io/badge/-Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C&labelColor=0D1117" /></a>
+<a href="https://medium.com/@prathivanthirunavukkarasu98"><img src="https://img.shields.io/badge/-Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00FF9C&labelColor=0D1117" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=00FF9C&style=flat-square&labelColor=0D1117" />
 
 </div>
 
 ---
 
-### 🧭 About Me
+### `> ~/about-me`
 
-I'm a **Python & ERP-focused Full Stack Developer** with hands-on experience designing, developing, and deploying scalable business applications using **Frappe Framework (ERPNext)**, **Python**, **REST APIs**, and **JavaScript**.
+```python
+class Prathivan:
+    def __init__(self):
+        self.role       = "Python & Frappe Developer"
+        self.location   = "Dammam, Saudi Arabia 🇸🇦"
+        self.current    = "Gulf Ventilation Company (a JGB USA company)"
+        self.languages  = ["English", "Tamil"]
 
-- 🔭 Currently building custom ERP modules, workflows, and compliance systems on **Frappe/ERPNext**
-- 🏭 Bring **3.3+ years of manufacturing background** (production supervision, die casting, quality control, ISO documentation) into every system I design
-- 🌍 Based in **Jeddah, Saudi Arabia** — open to ERP/full-stack opportunities in the region
-- 🎯 Specialize in **ISO compliance systems**, **CRM customization**, **manufacturing workflows**, and **business process automation**
-- 🌱 Quick learner with strong client-facing experience — onboarding, demos, and training included
+    @property
+    def stack(self):
+        return {
+            "backend"  : ["Python", "Frappe Framework", "FastAPI", "REST APIs"],
+            "erp"      : ["ERPNext", "Custom DocTypes", "Workflows", "Server Scripts"],
+            "frontend" : ["JavaScript", "Jinja", "HTML", "CSS"],
+            "database" : ["MariaDB", "MySQL", "SQL"],
+            "ops"      : ["Linux", "Git", "Bench CLI"],
+        }
+
+    @property
+    def superpowers(self):
+        return [
+            "ISO compliance & audit systems",
+            "Role-based permissions & approval workflows",
+            "CRM / Manufacturing module customization",
+            "Business process automation",
+            "Manufacturing domain knowledge (3+ yrs on the shop floor)",
+        ]
+
+    def status(self):
+        return "🟢 Open to Python / Frappe / ERPNext opportunities"
+
+
+me = Prathivan()
+print(me.status())
+```
 
 ---
 
-### 🛠️ Tech Stack
+### `> ~/tech-stack`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Frappe](https://img.shields.io/badge/Frappe%20Framework-0089FF?style=for-the-badge&logo=frappe&logoColor=white)
-![ERPNext](https://img.shields.io/badge/ERPNext-4C7CF3?style=for-the-badge&logo=erpnext&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-25D366?style=for-the-badge&logo=fastapi&logoColor=white)
-![Jinja](https://img.shields.io/badge/Jinja-B41717?style=for-the-badge&logo=jinja&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,js,fastapi,mysql,linux,git,html,css,vscode,github&theme=dark&perline=10" />
+
+<br/><br/>
+
+![Frappe](https://img.shields.io/badge/Frappe-0D1117?style=for-the-badge&logo=frappe&logoColor=00FF9C)
+![ERPNext](https://img.shields.io/badge/ERPNext-0D1117?style=for-the-badge&logo=erpnext&logoColor=00FF9C)
+![MariaDB](https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=00FF9C)
+![Jinja](https://img.shields.io/badge/Jinja-0D1117?style=for-the-badge&logo=jinja&logoColor=00FF9C)
+![REST API](https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=postman&logoColor=00FF9C)
 
 </div>
 
-**Also comfortable with:** Custom DocTypes · Server Scripts · Workflow Automation · Role-Based Permissions · Audit Tracking · SQL · MS Office
-
 ---
 
-### 💼 Featured Work
+### `> ~/projects`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🏆 ISO Certificate Management System**
-Complete ISO compliance & certificate lifecycle platform built from scratch on Frappe.
-- Custom DocTypes, automated approval workflows
-- Role-based permissions & audit tracking
-- Document control, versioning & compliance validation
+#### 🏆 `iso-certificate-management`
+A full ISO compliance and certificate lifecycle platform, built from scratch.
 
-`Frappe` `Python` `REST API` `SQL`
+```diff
++ Custom DocTypes & approval workflows
++ Role-based permissions & audit trail
++ Document control & versioning
++ Automated compliance validation
+```
+
+![](https://img.shields.io/badge/Frappe-0D1117?style=flat-square&logoColor=00FF9C) ![](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C) ![](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=mysql&logoColor=00FF9C)
 
 </td>
 <td width="50%" valign="top">
 
-**🚌 Travel Bus Booking System**
-End-to-end booking and management platform for a transport business.
-- Real-time booking & seat management
-- Custom CRM, Desk & Manufacturing module tailoring
-- Built to fit client-specific business workflows
+#### 🚌 `travel-bus-booking`
+End-to-end booking and fleet management for a transport business.
 
-`Frappe` `JavaScript` `Workflows`
+```diff
++ Real-time booking & seat management
++ Custom CRM & Desk workflows
++ Manufacturing module tailoring
++ Fits the client's own workflows
+```
+
+![](https://img.shields.io/badge/Frappe-0D1117?style=flat-square&logoColor=00FF9C) ![](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C) ![](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FF9C)
 
 </td>
 </tr>
 </table>
 
-📎 See the full project write-ups on my [portfolio site →](https://www.prathivan.com)
-
----
-
-### 📈 Experience Snapshot
-
-```text
-2026 – Present   Consular Support · Pravasi Bhartiya Sahayata Kendra, Jeddah (Consulate General of India)
-2024 – 2026      Full Stack Developer · Digital Wordings, Chennai
-2021 – 2024      Supervisor (Manufacturing) · Esgee Die Casting, Chennai
-2019 – 2020      Apprentice · TIDC India Ltd., Chennai
-```
-
-**Education:** B.E. Mechanical Engineering — J.J. College of Engineering and Technology
-**Certification:** Full Stack Web Developer — QSpiders, India
----
-
-### 📫 Let's Connect
-
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Website-prathivan.com-6C5CE7?style=flat-square)](https://www.prathivan.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=flat-square)](https://www.linkedin.com/in/prathivan-thirunavukkarasu)
-[![Email](https://img.shields.io/badge/✉️_Email-Reach_Out-D14836?style=flat-square)](mailto:prathivanthirunavukkarasu98@gmail.com)
-
-**+966-503063591 · +91-9751207439 · Jeddah, Saudi Arabia**
+**[`→ full write-ups on prathivan.com`](https://www.prathivan.com)**
 
 </div>
 
+---
+
+### `> git log --career`
+
+```bash
+* 2026-10 → now   (HEAD -> main)  Gulf Ventilation Company (JGB USA) · Dammam
+                                  ↳ Technical Documentation Engineer · TDS, GA drawings, compliance
+* 2026-02 → 2026-09               Consulate General of India (PBSK) · Jeddah
+                                  ↳ Clerk · consular support & case management
+* 2024-03 → 2026-01  (feat/erp)   Digital Wordings · Chennai
+                                  ↳ Full Stack Developer · Python & Frappe
+* 2021-12 → 2024-03               Esgee Die Casting · Chennai
+                                  ↳ Production Supervisor
+* 2019-06 → 2020-06  (init)       TIDC India Ltd. · Chennai
+                                  ↳ Apprentice
+```
+
+```yaml
+education:     B.E. Mechanical Engineering — J.J. College of Engineering & Technology (2019)
+certification: Full Stack Web Developer (Python, HTML, CSS, JS) — QSpiders, India
+```
+
+---
+
+### `> ~/stats`
+
 <div align="center">
 
-*Happy Coding 😎*
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&border_radius=10" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&border_radius=10" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&area_color=0F3D2E&hide_border=true" />
+
+</div>
+
+---
+
+### `> ~/contact`
+
+```bash
+$ ping prathivan
+```
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/🌐_prathivan.com-0D1117?style=for-the-badge)](https://www.prathivan.com)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0D1117?style=for-the-badge)](https://www.linkedin.com/in/prathivan-thirunavukkarasu)
+[![Email](https://img.shields.io/badge/✉️_Email_Me-0D1117?style=for-the-badge)](mailto:prathivanthirunavukkarasu98@gmail.com)
+
+`📍 Dammam, Saudi Arabia` · `+966 50 306 3591` · `+91 97512 07439`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3D2E,100:00FF9C&height=110&section=footer&text=%24%20exit%200&fontSize=20&fontColor=00FF9C&fontAlignY=70" width="100%" />
 
 </div>
