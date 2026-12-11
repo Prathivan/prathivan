@@ -80,53 +80,6 @@ print(me.status())
 ![Jinja](https://img.shields.io/badge/Jinja-0D1117?style=for-the-badge&logo=jinja&logoColor=00FF9C)
 ![REST API](https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=postman&logoColor=00FF9C)
 
-</div>
-
----
-
-### `> ~/projects`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🏆 `iso-certificate-management`
-A full ISO compliance and certificate lifecycle platform, built from scratch.
-
-```diff
-+ Custom DocTypes & approval workflows
-+ Role-based permissions & audit trail
-+ Document control & versioning
-+ Automated compliance validation
-```
-
-![](https://img.shields.io/badge/Frappe-0D1117?style=flat-square&logoColor=00FF9C) ![](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C) ![](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=mysql&logoColor=00FF9C)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🚌 `travel-bus-booking`
-End-to-end booking and fleet management for a transport business.
-
-```diff
-+ Real-time booking & seat management
-+ Custom CRM & Desk workflows
-+ Manufacturing module tailoring
-+ Fits the client's own workflows
-```
-
-![](https://img.shields.io/badge/Frappe-0D1117?style=flat-square&logoColor=00FF9C) ![](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C) ![](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FF9C)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**[`→ full write-ups on prathivan.com`](https://www.prathivan.com)**
-
-</div>
-
 ---
 
 ### `> git log --career`
